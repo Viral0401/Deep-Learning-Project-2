@@ -1,9 +1,9 @@
 # Deep Learning Project 2: Integer Arithmetic
 
-Viral Dalal, Shashwat Shah, Aditya [Surname]  
+Viral Dalal, Shashwat Shah, Aditya Patil  
 NYU CS-GY 6953 Deep Learning, Fall 2026, Project 2  
 Kaggle team: **Gulab Jamun** · Base model: `Qwen/Qwen2.5-0.5B-Instruct`  
-[Report (to be added)](report/report.pdf)
+[Report](report/Project%202%20Report.pdf)
 
 | Model | Val (300) | Public | Private | Params | GPU |
 |---|---|---|---|---|---|
@@ -60,7 +60,7 @@ Run the test-prediction cell (JSON index 22). It uses the notebook's fixed promp
 - Both submitted CSVs contain 600 rows, columns `id,answer`, and IDs in the same order as `data/sample_submission.csv`.
 - `aditya_run3.csv` and `aditya_run4.csv` were deleted after `cmp` confirmed both were byte-identical to `final_model/run3/Run 3.csv` and `final_model/submission_worked_grpo.csv`.
 - The three original ZIPs stay local and are ignored by Git. Intermediate SFT/replay/refinement adapters, checkpoint/recovery state, and macOS metadata are omitted. Final and anchor GRPO adapters, history/stats, scripts, configuration, provenance and reports are retained. No tracked file exceeds 50 MB.
-- `report/report_figures.ipynb` rebuilds figures without a GPU. Add the inputs listed in its first cell to `report/report_data/` and run with `report/` as the working directory. `report_data/` and `report.pdf` will be added later.
+- `report/report_figures.ipynb` rebuilds figures without a GPU. Add the inputs listed in its first cell to `report/report_data/` and run with `report/` as the working directory. `report_data/` will be added later. The report is included as `report/Project 2 Report.pdf`.
 
 ## Environment
 
