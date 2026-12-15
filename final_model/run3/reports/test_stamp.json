@@ -1,0 +1,7 @@
+{
+  "adapter_sha256": "f313930df2bf9bd2cdeb7fcbd588fa622e3784a738d545ee5ce3d4f65dfb4b0f",
+  "test_sha256": "f2ecb6f6767e261ddc1e568c4621814af67b9ae1ed87b235e5419ad798da5896",
+  "predictor_sha256": "bffdc955f3135fb1fc2703a0f0278fb805c906c50cb6f4d6d60abc3328af7ccd",
+  "prompt_sha256": "31c54c530bd7c7ab7e2d426e35bab2d916c15d90df2e7783d65171e09e6962c7",
+  "parser_sha256": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db"
+}

@@ -1,0 +1,68 @@
+{
+  "run": "Run 3",
+  "parent_public_score_reported": 0.99444,
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "seed": 42,
+  "lora": {
+    "rank": 12,
+    "alpha": 24,
+    "targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "dropout": 0.0,
+    "trainable_parameters": 811008
+  },
+  "anchor_sft": {
+    "epochs": 12,
+    "lr": 0.0002,
+    "effective_batch": 32
+  },
+  "anchor_grpo": {
+    "steps": 100,
+    "lr": 2e-05,
+    "settings": "unchanged starter GRPO"
+  },
+  "replay_sft": {
+    "epochs": 2,
+    "lr": 3e-05,
+    "numeric_weight": 1.8,
+    "hard_per_form": 75,
+    "hard_extra_repeats": 2,
+    "miss_extra_repeats": 4,
+    "effective_batch": 32
+  },
+  "refine_grpo": {
+    "steps": 120,
+    "lr": 1e-05,
+    "group": 8,
+    "temperature": 1.1,
+    "beta": 0.0,
+    "screen_group": 4,
+    "mixed_group_extra_repeats": 8,
+    "process_reward_cap": 0.15,
+    "answer_reward": [
+      1.0,
+      0.1,
+      0.0
+    ]
+  },
+  "selection": "Validation accuracy, one GRPO adapter; earlier checkpoint on ties",
+  "inference": {
+    "do_sample": false,
+    "num_beams": 1,
+    "num_return_sequences": 1,
+    "max_new_tokens": 128,
+    "prompt": "unchanged winning prompt",
+    "parser": "starter parser"
+  },
+  "inputs_sha256": {
+    "baseline.py": "a2c29325d8790dc055e6b4c9f8eba487816b46cc3073794dec1ffdea1bcc1284",
+    "reward.py": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db",
+    "requirements.txt": "20d0643050fe6ed5b33c2bd7cc4187245ab1df8c3c05faacbac313843bd73df9",
+    "train.csv": "091ec0cc4610cdcc061d90d5e816e4de31111988b66d01bc0e3e21f4ba3a10c6",
+    "validation.csv": "0c2139d34d23c79f4ba95cef71052e0a715ee4f5d57afa69df458c29d7916731",
+    "test.csv": "f2ecb6f6767e261ddc1e568c4621814af67b9ae1ed87b235e5419ad798da5896",
+    "sample_submission.csv": "8ed3e0255c3d571a26ee80f5bae8130816a1700147b72400639697ecf9c478e8"
+  }
+}

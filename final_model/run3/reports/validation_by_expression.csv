@@ -1,0 +1,31 @@
+stage,difficulty,form,correct,total,accuracy
+anchor_sft,easy,n + n,49,50,0.98
+anchor_sft,easy,n - n,50,50,1.0
+anchor_sft,hard,(n - n) * n,50,50,1.0
+anchor_sft,hard,n * n - n,49,50,0.98
+anchor_sft,medium,n * n,49,50,0.98
+anchor_sft,medium,n + n * n,50,50,1.0
+anchor_grpo,easy,n + n,49,50,0.98
+anchor_grpo,easy,n - n,50,50,1.0
+anchor_grpo,hard,(n - n) * n,50,50,1.0
+anchor_grpo,hard,n * n - n,49,50,0.98
+anchor_grpo,medium,n * n,50,50,1.0
+anchor_grpo,medium,n + n * n,50,50,1.0
+replay_sft,easy,n + n,49,50,0.98
+replay_sft,easy,n - n,50,50,1.0
+replay_sft,hard,(n - n) * n,50,50,1.0
+replay_sft,hard,n * n - n,49,50,0.98
+replay_sft,medium,n * n,49,50,0.98
+replay_sft,medium,n + n * n,50,50,1.0
+refine_grpo_step60,easy,n + n,49,50,0.98
+refine_grpo_step60,easy,n - n,50,50,1.0
+refine_grpo_step60,hard,(n - n) * n,50,50,1.0
+refine_grpo_step60,hard,n * n - n,49,50,0.98
+refine_grpo_step60,medium,n * n,49,50,0.98
+refine_grpo_step60,medium,n + n * n,50,50,1.0
+refine_grpo_final,easy,n + n,50,50,1.0
+refine_grpo_final,easy,n - n,50,50,1.0
+refine_grpo_final,hard,(n - n) * n,50,50,1.0
+refine_grpo_final,hard,n * n - n,49,50,0.98
+refine_grpo_final,medium,n * n,49,50,0.98
+refine_grpo_final,medium,n + n * n,50,50,1.0

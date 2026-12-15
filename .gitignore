@@ -1,0 +1,37 @@
+# Original archives (kept locally)
+/Run 3.zip
+/adapter_rft_v3.zip
+/project2_starterkit.zip
+
+# System, Python and notebook artifacts
+.DS_Store
+._*
+__MACOSX/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Training recovery state
+checkpoint-*/
+optimizer.*
+scheduler.*
+rng_state*
+scaler.pt
+training_args.bin
+
+# Credentials
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+*credentials*.json
+*secret*.json
+kaggle.json
+*.pem
+*.key
+
+# Generated inference output
+/reproduced/

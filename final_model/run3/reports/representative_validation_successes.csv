@@ -1,0 +1,35 @@
+id,expression,difficulty,expected,predicted,correct,form,completion
+validation_0000,69 - 41,easy,28,28,True,n - n,"69 - 41 = 28
+FINAL: 28"
+validation_0001,17 * 9,medium,153,153,True,n * n,"17 * 9 = 153
+FINAL: 153"
+validation_0002,79 - 78,easy,1,1,True,n - n,"79 - 78 = 1
+FINAL: 1"
+validation_0003,66 * 78 - 26,hard,5122,5122,True,n * n - n,"66 * 70 = 4620
+66 * 8 = 528
+4620 + 528 = 5148
+5148 - 26 = 5122
+FINAL: 5122"
+validation_0004,50 + 8 * 9,medium,122,122,True,n + n * n,"8 * 9 = 72
+50 + 72 = 122
+FINAL: 122"
+validation_0005,31 + 89,easy,120,120,True,n + n,"31 + 89 = 120
+FINAL: 120"
+validation_0006,(75 - 23) * 7,hard,364,364,True,(n - n) * n,"75 - 23 = 52
+52 * 7 = 364
+FINAL: 364"
+validation_0007,25 + 47,easy,72,72,True,n + n,"25 + 47 = 72
+FINAL: 72"
+validation_0009,39 * 64 - 29,hard,2467,2467,True,n * n - n,"39 * 60 = 2340
+39 * 4 = 156
+2340 + 156 = 2496
+2496 - 29 = 2467
+FINAL: 2467"
+validation_0010,42 * 7,medium,294,294,True,n * n,"42 * 7 = 294
+FINAL: 294"
+validation_0011,86 + 5 * 7,medium,121,121,True,n + n * n,"5 * 7 = 35
+86 + 35 = 121
+FINAL: 121"
+validation_0014,(99 - 42) * 8,hard,456,456,True,(n - n) * n,"99 - 42 = 57
+57 * 8 = 456
+FINAL: 456"

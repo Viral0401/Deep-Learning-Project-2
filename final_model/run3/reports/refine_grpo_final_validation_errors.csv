@@ -1,0 +1,8 @@
+id,expression,difficulty,expected,predicted,correct,form,completion
+validation_0108,78 * 97 - 68,hard,7498,7508,False,n * n - n,"78 * 90 = 7020
+78 * 7 = 546
+7020 + 546 = 7566
+7566 - 68 = 7508
+FINAL: 7508"
+validation_0191,56 * 9,medium,504,464,False,n * n,"56 * 9 = 464
+FINAL: 464"

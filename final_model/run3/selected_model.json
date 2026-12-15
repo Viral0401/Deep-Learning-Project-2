@@ -1,0 +1,11 @@
+{
+  "stage": "anchor_grpo",
+  "source_path": "anchor_grpo/adapter",
+  "adapter_sha256": "f313930df2bf9bd2cdeb7fcbd588fa622e3784a738d545ee5ce3d4f65dfb4b0f",
+  "validation_correct": 298,
+  "validation_total": 300,
+  "validation_accuracy": 0.9933333333333333,
+  "trainable_parameters": 811008,
+  "selection": "Highest overall validation exact match among GRPO-trained checkpoints; earlier checkpoint on tie.",
+  "test_inference": "One fixed-prompt greedy completion, at most 128 new tokens; starter answer parser."
+}

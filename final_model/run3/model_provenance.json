@@ -1,0 +1,6 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "base_commit": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "base_dtype": "torch.float16",
+  "gpu": "Tesla T4"
+}
